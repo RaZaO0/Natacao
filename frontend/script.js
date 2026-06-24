@@ -1,4 +1,4 @@
-const API = window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1" ? "http://localhost:3000" : "https://renderalgumacoisa.orender.com"
+const API = window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1" ? "http://localhost:3000" : "https://site-natacao-6uvm.onrender.com"
  
 async function cadastrarAluno(event) {
     event.preventDefault();
